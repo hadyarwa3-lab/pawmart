@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PawMart — Everyday Essentials for Cats &amp; Dogs</title>
+<meta name="description" content="PawMart: thoughtfully chosen food, toys and accessories for happy cats and dogs.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top">
+<header class="hd"><div class="wrap nav">
+  <a class="logo" href="#top">🐾 PawMart</a>
+  <nav id="nav"><a href="#featured">Featured</a><a href="#categories">Categories</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+  <button class="cart-btn" id="cartBtn" aria-label="Open cart">🛒<b id="count">0</b></button>
+  <button class="burger" id="burger" aria-label="Toggle menu">☰</button>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap hero-g">
+  <div class="rv">
+    <span class="tag">Free delivery over $50</span>
+    <h1>Everyday happiness for <em>cats &amp; dogs</em></h1>
+    <p>Honest food, sturdy toys and cosy essentials — chosen by pet lovers, for the ones who greet you at the door.</p>
+    <div class="cta"><a class="btn" href="#shop">Shop now</a><a class="btn ghost" href="#categories">Browse categories</a></div>
+    <ul class="stats"><li><b>4.8★</b> avg rating</li><li><b>12k+</b> happy pets</li><li><b>30-day</b> returns</li></ul>
+  </div>
+  <div class="hero-art rv" id="heroArt"></div>
+</div></section>
+
+<section id="featured" class="sec"><div class="wrap">
+  <div class="sh"><h2>Featured products</h2><a href="#shop">View all →</a></div>
+  <div class="grid" id="featuredGrid"></div>
+</div></section>
+
+<section id="categories" class="sec alt"><div class="wrap">
+  <div class="sh"><h2>Shop by category</h2></div>
+  <div class="cats" id="catGrid"></div>
+</div></section>
+
+<section id="shop" class="sec"><div class="wrap">
+  <div class="sh"><h2>All products</h2></div>
+  <div class="tools">
+    <input id="q" type="search" placeholder="🔍 Search products…" aria-label="Search products">
+    <select id="fc" aria-label="Filter by category"></select>
+    <select id="fs" aria-label="Sort"><option value="">Sort: Featured</option><option value="asc">Price: Low to High</option><option value="desc">Price: High to Low</option></select>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" hidden><p>🐾 No products match your search.</p><button class="btn ghost" id="reset">Clear filters</button></div>
+</div></section>
+
+<section class="wrap"><div class="promo rv">
+  <div><h2>Treat week: 20% off all treats</h2><p>Use code <b>PAWS20</b> at checkout (demo code).</p></div>
+  <a class="btn light" href="#shop" data-cat="Food & Treats">Shop treats</a>
+</div></section>
+
+<section id="best" class="sec"><div class="wrap">
+  <div class="sh"><h2>Best sellers</h2></div>
+  <div class="grid" id="bestGrid"></div>
+</div></section>
+
+<section id="about" class="sec alt"><div class="wrap about">
+  <div class="ab-art rv" id="aboutArt"></div>
+  <div class="rv">
+    <span class="tag">Our story</span>
+    <h2>A small shop with big love for pets</h2>
+    <p>PawMart started with a kitchen table, two rescue dogs and a very opinionated cat. We stock only what we'd give our own pets: quality ingredients, durable materials and fair prices.</p>
+    <p>Every product is tested at home before it reaches the shelf — tail-wag approved.</p>
+  </div>
+</div></section>
+
+<section id="reviews" class="sec"><div class="wrap">
+  <div class="sh"><h2>Loved by pet parents</h2></div>
+  <div class="rev">
+    <blockquote class="rv">“My beagle destroyed every toy until the rope bone. Three months in and it's still intact!”<cite>— Maya R., dog mom</cite></blockquote>
+    <blockquote class="rv">“Fast delivery and the cat bed is unbelievably soft. Biscuit hasn't left it since.”<cite>— Omar K., cat dad</cite></blockquote>
+    <blockquote class="rv">“Great prices, friendly support, and the treats vanish in seconds. Our go-to shop.”<cite>— Lena S., two dogs &amp; a cat</cite></blockquote>
+  </div>
+</div></section>
+
+<section id="contact" class="sec alt"><div class="wrap cont">
+  <div><h2>Say hello</h2><p>Questions about an order or the right food? We reply within a day.</p>
+    <p>📍 12 Willow Lane, Greenfield<br>📞 (555) 010-2030<br>✉️ hello@pawmart.example<br>🕘 Mon–Sat, 9am–6pm</p></div>
+  <form id="form">
+    <input required placeholder="Your name"><input required type="email" placeholder="Email address">
+    <textarea required rows="4" placeholder="How can we help?"></textarea>
+    <button class="btn">Send message</button>
+  </form>
+</div></section>
+</main>
+
+<footer class="ft"><div class="wrap">
+  <div class="ft-g"><div><a class="logo" href="#top">🐾 PawMart</a><p>Everyday essentials for cats &amp; dogs.</p></div>
+  <div><b>Shop</b><a href="#shop" data-cat="Dog Supplies">Dogs</a><a href="#shop" data-cat="Cat Supplies">Cats</a><a href="#shop" data-cat="Toys">Toys</a></div>
+  <div><b>Store</b><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></div></div>
+  <p class="note">Portfolio Demo — Concept website created to showcase web development and digital catalog solutions.</p>
+</div></footer>
+
+<div class="ov" id="ov"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping cart">
+  <div class="dh"><h3>Your cart</h3><button class="x" data-close aria-label="Close">✕</button></div>
+  <div class="items" id="items"></div>
+  <div class="df"><div class="tot"><span>Total</span><b id="total">$0.00</b></div><button class="btn full" id="checkout">Checkout</button><small>Demo store — no real payments.</small></div>
+</aside>
+<div class="modal" id="modal" role="dialog" aria-modal="true"></div>
+<div class="toast" id="toast"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
